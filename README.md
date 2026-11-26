@@ -1,0 +1,44 @@
+# FabStyle English
+
+A fan English translation patch for **FabStyle**, the Japan-only Nintendo 3DS fashion-shop game
+(title ID `0004000000071D00`). Works on Citra / Azahar and on real 3DS consoles with Luma3DS.
+
+**[Download the latest release](../../releases/latest)** · Project page: https://no-check9467.github.io/FabStyle-English/
+
+![Dialogue](images/dialogue.png)
+
+## Translated
+- All story dialogue, menus and messages
+- Items, characters, shops, brands, salon options and mails
+- Phone glossary (A–Z tabs, alphabetical order) and character list (A–Z)
+- Interface text built into the game program (money screens, filters, stock buying)
+- Buttons, titles and labels drawn in images
+
+## Not translated (yet)
+- Cinematics and voiced 3D scenes (Japanese audio, no subtitles)
+- A few labels inside Academy lesson diagrams
+- The name-entry keyboard (English letters are under その他)
+
+Money stays in yen. Character names use the game's own English spellings (Leo, Yves, Alisa, Suezou…).
+
+## Install
+You need your own copy of the game; the patch does not contain it.
+
+**Citra / Azahar:** copy `Citra/0004000000071D00` from the zip into Citra's `load/mods/` folder
+(right-click the game > Open Mods Location).
+
+**Real 3DS (Luma3DS):** install your FabStyle `.cia` as usual, copy the zip's `3DS/luma` folder to the
+SD card root, then hold SELECT at power-on and enable **Enable game patching**.
+
+To uninstall, delete the `0004000000071D00` folder.
+
+## Reporting problems
+Open an issue with a screenshot and where it happened (Japanese text left, cut-off lines, typos).
+
+## Credits
+Solo fan project, made with PowerShell, Citra, Git CMD and Python.
+
+The program code was read from a copy of Rocket Robz & Sidier's English patch build only to locate the
+game's built-in text; none of their translation is used in this patch.
+
+FabStyle is © Koei Tecmo Games. Unofficial fan project, not affiliated with or endorsed by them.

@@ -1,0 +1,8 @@
+# never commit game data or patch builds here: the patch zip goes in a GitHub Release
+*.zip
+*.cia
+*.3ds
+*.bin
+*.dat
+*.g1t
+*.arc
