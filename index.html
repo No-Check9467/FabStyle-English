@@ -57,7 +57,7 @@
       Run your own boutique in Harbor City, dress your customers and win the Business Awards, now in English.</p>
     <a class="btn" href="https://github.com/No-Check9467/FabStyle-English/releases/latest">Download the patch</a>
     <a class="btn ghost" href="#install">How to install</a>
-    <p class="meta">Version 0.9 beta · 4.7 MB · works on Citra / Azahar and real 3DS (Luma3DS)</p>
+    <p class="meta">Version 0.9.1 beta · 6.6 MB · works on Citra / Azahar and real 3DS (Luma3DS)</p>
   </header>
 
   <div class="shots">
@@ -107,13 +107,23 @@
       <li>Start the game.</li>
     </ol>
 
+    <h3>Citra / Azahar on Android</h3>
+    <ol>
+      <li>Find the emulator's user folder (the one you picked on first launch; older Citra builds use <code>Internal storage/citra-emu</code>).</li>
+      <li>Copy <code>Citra/0004000000071D00</code> into <code>&lt;user folder&gt;/load/mods/</code> (create <code>load</code> and <code>mods</code> if they don't exist).</li>
+      <li>Fully close the emulator and start the game again.</li>
+    </ol>
+
     <h3>Real 3DS (Luma3DS custom firmware)</h3>
     <ol>
       <li>Install your FabStyle <code>.cia</code> as usual (for example with FBI).</li>
-      <li>Copy the <code>luma</code> folder from the patch's <code>3DS</code> folder to the root of your SD card, merging with the existing one.</li>
+      <li>Open the patch's <code>3DS-SD-card-root</code> folder and copy the <code>luma</code> folder inside it to the <b>root</b> of your SD card, merging with the existing one.
+        You must end up with <code>SD:/luma/titles/0004000000071D00/</code>, <b>not</b> <code>SD:/3ds/luma/…</code>.</li>
       <li>Hold <b>SELECT</b> while powering on, turn on <b>Enable game patching</b>, and save.</li>
       <li>Start the game.</li>
     </ol>
+    <p class="meta">Still Japanese everywhere? The folder is in the wrong place, or its name isn't exactly <code>0004000000071D00</code>.
+      Use a clean, unpatched Japanese copy (v1.0) and don't combine this patch with another translation.</p>
     <p class="meta">To uninstall, delete the <code>0004000000071D00</code> folder you copied.</p>
   </section>
 
@@ -126,8 +136,7 @@
   <section>
     <h2>Credits</h2>
     <p>Solo fan project, made with PowerShell, Citra, Git CMD and Python.</p>
-    <p class="meta">The program code was read from a copy of Rocket Robz &amp; Sidier's English patch build only to locate the game's
-      built-in text; none of their translation is used in this patch.
+    <p class="meta">Everything is translated from the original Japanese game files; no text or images from earlier fan translations are used.
       FabStyle is © Koei Tecmo Games. This is an unofficial fan project, not affiliated with or endorsed by them.</p>
   </section>
 

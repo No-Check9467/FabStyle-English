@@ -24,13 +24,26 @@ Money stays in yen. Character names use the game's own English spellings (Leo, Y
 ## Install
 You need your own copy of the game; the patch does not contain it.
 
-**Citra / Azahar:** copy `Citra/0004000000071D00` from the zip into Citra's `load/mods/` folder
-(right-click the game > Open Mods Location).
+**Citra / Azahar (PC):** copy `Citra/0004000000071D00` from the zip into the emulator's `load/mods/` folder
+(right-click the game > Open Mods Location), so you get `load/mods/0004000000071D00/romfs` and `.../exefs/code.ips`.
 
-**Real 3DS (Luma3DS):** install your FabStyle `.cia` as usual, copy the zip's `3DS/luma` folder to the
-SD card root, then hold SELECT at power-on and enable **Enable game patching**.
+**Citra / Azahar (Android):** copy `Citra/0004000000071D00` into `<emulator user folder>/load/mods/`
+(create `load` and `mods` if needed), then fully close and restart the emulator.
+
+**Real 3DS (Luma3DS):** install your FabStyle `.cia` as usual, then copy the `luma` folder from the zip's
+`3DS-SD-card-root` folder to the **root** of the SD card. The result must be `SD:/luma/titles/0004000000071D00/`,
+**not** `SD:/3ds/luma/...`. Hold SELECT at power-on and enable **Enable game patching**.
+
+Use a clean, unpatched Japanese copy (v1.0) and don't combine this patch with another translation.
 
 To uninstall, delete the `0004000000071D00` folder.
+
+## What's new in v0.9.1 beta
+- Rebuilt entirely on the original Japanese game files: title menu, logo and several screens that stayed
+  in Japanese on a clean copy are now translated (216 files + code.ips)
+- More image text translated: title menu, buttons, seasons, brand logos, avatar/dresser/closet screens, save screens
+- Install fix: the 3DS folder is now called `3DS-SD-card-root` (it was easy to copy it into `SD:/3ds` by mistake)
+- Install steps for Android emulators and a troubleshooting section in README.txt
 
 ## Reporting problems
 Open an issue with a screenshot and where it happened (Japanese text left, cut-off lines, typos).
@@ -38,7 +51,7 @@ Open an issue with a screenshot and where it happened (Japanese text left, cut-o
 ## Credits
 Solo fan project, made with PowerShell, Citra, Git CMD and Python.
 
-The program code was read from a copy of Rocket Robz & Sidier's English patch build only to locate the
-game's built-in text; none of their translation is used in this patch.
+Everything is translated from the original Japanese game files; no text or images from earlier fan
+translations are used.
 
 FabStyle is © Koei Tecmo Games. Unofficial fan project, not affiliated with or endorsed by them.
