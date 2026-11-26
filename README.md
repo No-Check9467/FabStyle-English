@@ -5,7 +5,7 @@ A fan English translation patch for **FabStyle**, the Japan-only Nintendo 3DS fa
 
 **[Download the latest release](../../releases/latest)** · Project page: https://no-check9467.github.io/FabStyle-English/
 
-![Dialogue](images/dialogue.png)
+<img src="images/dialogue.png" width="280" alt="Story dialogue"> <img src="images/glossary.png" width="280" alt="Phone glossary, A-Z"> <img src="images/romance.png" width="280" alt="Profiles and relationships">
 
 ## Translated
 - All story dialogue, menus and messages
