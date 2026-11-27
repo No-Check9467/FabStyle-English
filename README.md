@@ -38,7 +38,13 @@ Use a clean, unpatched Japanese copy (v1.0) and don't combine this patch with an
 
 To uninstall, delete the `0004000000071D00` folder.
 
-## What's new in v0.9.1 beta
+## What's new in v0.9.2 beta
+- Fixed cut-off text: the game doesn't scroll, so lines past the box were lost. About 300 dialogue, quiz and
+  study texts were re-wrapped or shortened to fit
+- Fixed spaces showing as "_" in the dialogue box
+- Fixed truncated labels on the character card (promotions) and the monthly goal banner
+
+## v0.9.1 beta
 - Rebuilt entirely on the original Japanese game files: title menu, logo and several screens that stayed
   in Japanese on a clean copy are now translated (216 files + code.ips)
 - More image text translated: title menu, buttons, seasons, brand logos, avatar/dresser/closet screens, save screens
