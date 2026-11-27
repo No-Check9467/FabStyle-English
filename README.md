@@ -38,7 +38,12 @@ Use a clean, unpatched Japanese copy (v1.0) and don't combine this patch with an
 
 To uninstall, delete the `0004000000071D00` folder.
 
-## What's new in v0.9.2 beta
+## What's new in v0.9.3 beta
+- Fixed academy quiz questions cut off at the bottom of the box (20 questions shortened to 3 lines)
+- Quiz questions that rely on Japanese cultural knowledge (chopstick manners, kaiseki dishes, keigo,
+  business terms...) now give an English hint, like the literal meaning of the Japanese word
+
+## v0.9.2 beta
 - Fixed cut-off text: the game doesn't scroll, so lines past the box were lost. About 300 dialogue, quiz and
   study texts were re-wrapped or shortened to fit
 - Fixed spaces showing as "_" in the dialogue box
