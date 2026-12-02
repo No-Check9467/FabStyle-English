@@ -13,15 +13,22 @@ A fan English translation patch for **FabStyle**, the Japan-only Nintendo 3DS fa
 - Phone glossary (A–Z tabs, alphabetical order) and character list (A–Z)
 - Interface text built into the game program (money screens, filters, stock buying)
 - Buttons, titles and labels drawn in images
+- Cutscene videos: English subtitles (voices stay Japanese), opening logo, narration boxes and ending credits (people's names kept in Japanese)
+- Voiced real-time 3D scenes: the English transcript is shown on the bottom screen (voices stay Japanese)
+- Dates: month names (Apr, May…) instead of "3 yr 4 mo" on the date window, start-of-month banner and money screens
 
 ## Not translated (yet)
-- Cinematics and voiced 3D scenes (Japanese audio, no subtitles)
+- Save slots still show the date as "yr / mo" numbers
+- Ending song lyrics
 - A few labels inside Academy lesson diagrams
 - The name-entry keyboard (English letters are under その他)
 
 Money stays in yen. Character names use the game's own English spellings (Leo, Yves, Alisa, Suezou…).
 
 ## Install
+Pick one zip from the release: **`-Emulator-Citra-Azahar-ManicEMU.zip`** for Citra / Azahar (PC, Android) and Manic EMU (iOS),
+or **`-3DS-Luma.zip`** for a real 3DS. Both contain the same translation.
+
 You need your own copy of the game; the patch does not contain it.
 
 **Citra / Azahar (PC):** copy `Citra/0004000000071D00` from the zip into the emulator's `load/mods/` folder
@@ -29,6 +36,10 @@ You need your own copy of the game; the patch does not contain it.
 
 **Citra / Azahar (Android):** copy `Citra/0004000000071D00` into `<emulator user folder>/load/mods/`
 (create `load` and `mods` if needed), then fully close and restart the emulator.
+
+**Manic EMU (iPhone / iPad, no computer needed):** unzip the download in the Files app, copy the folder
+`Citra/0004000000071D00` and paste it into `On My iPhone/Manic EMU/3DS/load/mods/` (create `load` and `mods` if needed),
+so you get `.../mods/0004000000071D00/romfs`. Keep the folder name exact, then fully close and restart Manic EMU.
 
 **Real 3DS (Luma3DS):** install your FabStyle `.cia` as usual, then copy the `luma` folder from the zip's
 `3DS-SD-card-root` folder to the **root** of the SD card. The result must be `SD:/luma/titles/0004000000071D00/`,
@@ -38,7 +49,14 @@ Use a clean, unpatched Japanese copy (v1.0) and don't combine this patch with an
 
 To uninstall, delete the `0004000000071D00` folder.
 
-## What's new in v0.9.3 beta
+## What's new in v0.9.5 beta
+- Cutscene videos now have English subtitles, plus translated opening logo, narration boxes and ending credits
+- Voiced real-time 3D scenes (no text box in the original) show an English transcript on the bottom screen
+- Month names instead of "yr / mo" counters on the date window, start-of-month banner and money screens
+- Two smaller downloads: one zip for emulators (Citra, Azahar, Manic EMU), one for a real 3DS
+- Install steps for Manic EMU on iPhone / iPad
+
+## v0.9.3 beta
 - Fixed academy quiz questions cut off at the bottom of the box (20 questions shortened to 3 lines)
 - Quiz questions that rely on Japanese cultural knowledge (chopstick manners, kaiseki dishes, keigo,
   business terms...) now give an English hint, like the literal meaning of the Japanese word
